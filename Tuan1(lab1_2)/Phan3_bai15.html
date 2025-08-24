@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Thanh Toán</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9f9; padding: 20px; }
+    form { max-width: 600px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    h2 { text-align: center; color: #333; }
+    .row { margin-bottom: 15px; }
+    label { font-weight: bold; display: block; margin-bottom: 6px; }
+    input, select, textarea {
+      width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px;
+    }
+    .payment-method { display: flex; gap: 10px; }
+    .payment-method label { font-weight: normal; }
+    button {
+      display: block; width: 100%; padding: 12px;
+      border: none; border-radius: 6px;
+      background: #2563eb; color: #fff; font-size: 16px; cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+
+  <h2>Thanh Toán Đơn Hàng</h2>
+
+  <form action="#" method="post">
+    <!-- Thông tin cá nhân -->
+    <div class="row">
+      <label for="name">Họ và tên:</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="row">
+      <label for="phone">Số điện thoại:</label>
+      <input type="tel" id="phone" name="phone" required>
+    </div>
+
+    <div class="row">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email">
+    </div>
+
+    <!-- Địa chỉ giao hàng -->
+    <div class="row">
+      <label for="address">Địa chỉ giao hàng:</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+    </div>
+
+    <!-- Hình thức thanh toán -->
+    <div class="row">
+      <label>Hình thức thanh toán:</label>
+      <div class="payment-method">
+        <input type="radio" id="cod" name="payment" value="cod" checked>
+        <label for="cod">Thanh toán khi nhận hàng (COD)</label>
+      </div>
+      <div class="payment-method">
+        <input type="radio" id="bank" name="payment" value="bank">
+        <label for="bank">Chuyển khoản ngân hàng</label>
+      </div>
+      <div class="payment-method">
+        <input type="radio" id="card" name="payment" value="card">
+        <label for="card">Thẻ tín dụng/Ghi nợ</label>
+      </div>
+    </div>
+
+    <button type="submit">Xác nhận thanh toán</button>
+  </form>
+
+</body>
+</html>

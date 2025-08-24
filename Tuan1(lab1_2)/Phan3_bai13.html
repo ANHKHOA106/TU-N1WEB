@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Form đặt bàn quán ăn</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    form { max-width: 500px; margin: auto; border: 1px solid #ddd; padding: 20px; border-radius: 8px; }
+    .row { margin-bottom: 15px; }
+    label { font-weight: bold; display: block; margin-bottom: 6px; }
+    input, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; }
+    button { padding: 10px 20px; border: 0; border-radius: 6px; background: #f97316; color: #fff; cursor: pointer; }
+    button:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <h2>Đặt bàn quán ăn</h2>
+
+  <form action="#" method="post">
+    <!-- Tên -->
+    <div class="row">
+      <label for="name">Họ và tên:</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <!-- Số người -->
+    <div class="row">
+      <label for="people">Số người:</label>
+      <input type="number" id="people" name="people" min="1" max="50" required>
+    </div>
+
+    <!-- Ngày giờ -->
+    <div class="row">
+      <label for="date">Ngày đặt:</label>
+      <input type="date" id="date" name="date" required>
+    </div>
+
+    <div class="row">
+      <label for="time">Giờ đặt:</label>
+      <input type="time" id="time" name="time" required>
+    </div>
+
+    <!-- Yêu cầu đặc biệt -->
+    <div class="row">
+      <label for="request">Yêu cầu đặc biệt:</label>
+      <textarea id="request" name="request" rows="4" placeholder="Ví dụ: Bàn gần cửa sổ, ăn chay, thêm bánh kẹo..."></textarea>
+    </div>
+
+    <button type="submit">Đặt bàn</button>
+  </form>
+</body>
+</html>

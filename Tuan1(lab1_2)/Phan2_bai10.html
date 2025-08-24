@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio - Trần Vũ Anh Khoa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 30px;
+    }
+    header img {
+      border-radius: 50%;
+      width: 120px;
+      height: 120px;
+      margin-bottom: 15px;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      background: #f4f4f4;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    a {
+      text-decoration: none;
+      color: #0077b6;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="avatar.jpg" alt="Ảnh đại diện">
+    <h1>Trần Vũ Anh Khoa</h1>
+    <p>Email: euan1064@gmail.com | SĐT: 0829021951</p>
+  </header>
+
+  <!-- Giới thiệu -->
+  <section>
+    <h2>Giới thiệu</h2>
+    <p>Xin chào! Tôi là <b>Trần Vũ Anh Khoa</b>, hiện đang học tập và phát triển kỹ năng lập trình. 
+       Tôi quan tâm đến phát triển web và muốn xây dựng những dự án sáng tạo, hữu ích cho cộng đồng.</p>
+  </section>
+
+  <!-- Dự án -->
+  <section>
+    <h2>Dự án</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Website giới thiệu cá nhân</h3>
+        <p>Trang web tĩnh viết bằng HTML & CSS để giới thiệu thông tin cá nhân.</p>
+        <a href="#">Xem chi tiết</a>
+      </div>
+      <div class="project-card">
+        <h3>Ứng dụng Quản lý công việc</h3>
+        <p>Ứng dụng nhỏ quản lý danh sách công việc (To-do List) với JavaScript.</p>
+        <a href="#">Xem chi tiết</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Liên hệ -->
+  <section>
+    <h2>Liên hệ</h2>
+    <p>Kết nối với tôi qua:</p>
+    <ul>
+      <li><a href="https://github.com/your-github" target="_blank">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/your-linkedin" target="_blank">LinkedIn</a></li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Trần Vũ Anh Khoa</p>
+  </footer>
+
+</body>
+</html>

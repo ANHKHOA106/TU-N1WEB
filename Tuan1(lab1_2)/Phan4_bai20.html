@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>CV - Trần Vũ Anh Khoa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --primary: #0ea5e9;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: #f7f7f7;
+      margin: 0; padding: 24px;
+    }
+    .cv {
+      max-width: 900px; margin: auto; background: var(--bg);
+      border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.06);
+      overflow: hidden;
+    }
+    header {
+      display: flex; gap: 20px; align-items: center;
+      background: linear-gradient(90deg, #0ea5e9, #38bdf8);
+      color: #fff; padding: 24px;
+    }
+    header img {
+      width: 110px; height: 110px; border-radius: 50%;
+      object-fit: cover; border: 3px solid rgba(255,255,255,.6);
+      background: #fff;
+    }
+    header h1 { margin: 0; font-size: 28px; }
+    header p { margin: 4px 0 0; opacity: .95; }
+    .content { display: grid; grid-template-columns: 1fr 2fr; gap: 24px; padding: 24px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px; }
+    h2 {
+      font-size: 18px; margin: 0 0 12px; color: var(--primary);
+      border-bottom: 2px solid #e5e7eb; padding-bottom: 6px;
+    }
+    .muted { color: var(--muted); font-size: 14px; }
+    ul { padding-left: 18px; margin: 6px 0; }
+    .tag {
+      display: inline-block; padding: 6px 10px; margin: 6px 6px 0 0;
+      border: 1px solid #e5e7eb; border-radius: 20px; font-size: 13px;
+    }
+    .item { margin-bottom: 12px; }
+    .item-title { font-weight: bold; }
+    .item-meta { font-size: 13px; color: var(--muted); }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 760px) { .content { grid-template-columns: 1fr; } }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .cv { box-shadow: none; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv">
+    <header>
+      <!-- Đổi ảnh avatar.jpg thành ảnh thật của bạn (đặt cùng thư mục hoặc ./images/avatar.jpg) -->
+      <img src="avatar.jpg" alt="Ảnh đại diện - Trần Vũ Anh Khoa" />
+      <div>
+        <h1>Trần Vũ Anh Khoa</h1>
+        <p>Sinh viên | Yêu thích phát triển web • Dễ gần gũi và thân thiện</p>
+        <p class="muted">
+          📧 euan1064@gmail.com &nbsp;|&nbsp; 📞 0829021951 &nbsp;|&nbsp; 🎂 11/06/2005
+        </p>
+        <p class="muted">
+          <a href="https://github.com/your-github" target="_blank">GitHub</a> ·
+          <a href="https://linkedin.com/in/your-linkedin" target="_blank">LinkedIn</a>
+        </p>
+      </div>
+    </header>
+
+    <div class="content">
+      <!-- Cột trái -->
+      <aside class="card">
+        <h2>Thông tin cá nhân</h2>
+        <ul>
+          <li>Địa chỉ: (cập nhật)</li>
+          <li>Giới tính: Nam</li>
+          <li>Sở thích: Chơi thể thao</li>
+        </ul>
+
+        <h2>Kỹ năng</h2>
+        <div>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript (cơ bản)</span>
+          <span class="tag">Git / GitHub</span>
+          <span class="tag">Làm việc nhóm</span>
+          <span class="tag">Giao tiếp</span>
+        </div>
+
+        <h2>Liên hệ</h2>
+        <ul>
+          <li>Email: <a href="mailto:euan1064@gmail.com">euan1064@gmail.com</a></li>
+          <li>Điện thoại: 0829021951</li>
+        </ul>
+      </aside>
+
+      <!-- Cột phải -->
+      <main class="card">
+        <h2>Kinh nghiệm</h2>
+
+        <!-- Ví dụ 1 (hãy sửa cho đúng thực tế của bạn) -->
+        <div class="item">
+          <div class="item-title">Cộng tác viên Web (dự án cá nhân)</div>
+          <div class="item-meta">01/2025 – nay · Tự học/Side project</div>
+          <ul>
+            <li>Xây dựng trang giới thiệu cá nhân bằng HTML/CSS, triển khai trên GitHub Pages.</li>
+            <li>Tạo form liên hệ, form đăng ký; tối ưu hiển thị trên di động.</li>
+          </ul>
+        </div>
+
+        <!-- Ví dụ 2 -->
+        <div class="item">
+          <div class="item-title">Thành viên CLB CNTT (nếu có)</div>
+          <div class="item-meta">2024 – 2025 · Trường/CLB</div>
+          <ul>
+            <li>Tham gia tổ chức workshop chia sẻ kỹ năng tin học cơ bản.</li>
+            <li>Làm việc nhóm, giao tiếp với thành viên và hỗ trợ kỹ thuật.</li>
+          </ul>
+        </div>
+
+        <h2>Học vấn</h2>
+        <div class="item">
+          <div class="item-title">Sinh viên (chuyên ngành …)</div>
+          <div class="item-meta">2023 – nay · Trường …</div>
+          <ul>
+            <li>Môn yêu thích: Tin học, Toán, Tiếng Anh.</li>
+            <li>Hoạt động: Thể thao, tình nguyện (nếu có).</li>
+          </ul>
+        </div>
+
+        <!-- (Tùy chọn) Dự án -->
+        <h2>Dự án tiêu biểu</h2>
+        <div class="item">
+          <div class="item-title">Portfolio cá nhân</div>
+          <div class="item-meta"><a href="#" target="_blank">Link dự án</a> · 2025</div>
