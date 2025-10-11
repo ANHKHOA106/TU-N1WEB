@@ -1,0 +1,89 @@
+.container {
+    display: grid;
+    grid-template-areas: "menu menu" "header header" "section aside" "footer footer";
+    width: 960px;
+    margin: 0 auto;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid black;
+}
+
+.menu {
+    grid-area: menu;
+    display: flex;
+}
+
+.header {
+    grid-area: header;
+}
+
+.header img {
+    width: 960px;
+}
+
+.section {
+    grid-area: section;
+    background-color: #eef5ff;
+    margin: 5px;
+    padding: 20px;
+}
+
+.form {
+    background-color: #0463fb;
+    justify-content: center;
+}
+
+input {
+    padding: 5px;
+}
+
+.aside {
+    grid-area: aside;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: blue;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.link {
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.link a:hover {
+    color: blue;
+}
+
+.link a {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-top: 10px;
+}
+
+.box1 {
+    display: flex;
+}
+
+.box1 p {
+    margin-left: 30px
+}
+
+.box2 {
+    display: flex;
+}
+
+.box2 p {
+    margin-left: 30px
+}
+
+.box3 {
+    display: flex;
+}
+
+.box3 img {
+    width: 100%;
+}
